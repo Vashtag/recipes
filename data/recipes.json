@@ -1,5 +1,44 @@
 [
   {
+    "id": "6221cd7e-cf1d-4b90-8d28-2b7da89a1eb3",
+    "title": "One Pan Marry Me Chicken Pasta",
+    "image": "https://nourishedbynic.com/wp-content/uploads/2025/01/marry-me-chicken-pasta.jpg",
+    "category": [
+      "Dinner",
+      "Pasta"
+    ],
+    "servings": "4",
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "sourceUrl": "https://nourishedbynic.com/one-pan-marry-me-chicken-pasta/",
+    "notes": "This Marry Me Chicken Pasta is a delicious recipe for date night or a weeknight dinner, made with sun dried tomatoes, basil and Parmesan.",
+    "ingredients": [
+      "2 tbsp olive oil (divided)",
+      "1 lb lean ground chicken",
+      "½ tsp salt",
+      "½ tsp black pepper",
+      "4 cloves garlic (pressed)",
+      "½ yellow onion (diced (about 1 cup))",
+      "½ cup chopped sundried tomatoes",
+      "1 tbsp Italian seasoning",
+      "1 tsp red pepper flakes",
+      "1/2 tsp paprika",
+      "3 large handfuls fresh spinach",
+      "2.5 cups low sodium chicken broth",
+      "10 oz small pasta (small pasta shells (about 1 + ¼ cup dry pasta))",
+      "½ cup Parmesan cheese (grated)",
+      "½ cup 5% plain Greek yogurt (see notes)",
+      "Fresh basil (for topping)"
+    ],
+    "instructions": [
+      "In a large pan over medium-high heat add 1 tbsp of olive oil. Once hot, add the ground chicken. Use a spatula to gently break up the meat, stirring frequently until fully cooked and no longer pink in colour. Season with salt and black pepper.",
+      "Once the meat is cooked, add the remaining 1 tbsp of olive oil followed by the garlic, onion, sundried tomatoes, Italian seasoning, red pepper flakes, and paprika. Cook, stirring frequently until garlic is fragrant and onions appear translucent in colour. Add the spinach in, stirring until wilted.",
+      "To the same pan, pour in chicken broth and add the dry pasta. Bring to a boil. Once boiling, reduce the heat to a simmer, cover and allow the pasta to cook (this should take about 15 - 20 minutes depending on the size and type of your pasta). I recommend stirring periodically to ensure the bottom of the pan does not burn.",
+      "Remove from the heat, stir in Parmesan cheese and Greek yogurt. Serve topped with fresh basil"
+    ],
+    "addedAt": "2026-12-17T00:46:01.113Z"
+  },
+  {
     "id": "16dc9abc-6028-4f17-9ee3-881e09a3d4d8",
     "title": "Apple + Oat Bread",
     "image": "http://static1.squarespace.com/static/5313b7c3e4b08cb68817cf91/t/5f8a08c3657662175509e8f2/1602881783338/Apple+%2B+Oat+Bread+_+Sarah+J.+Hauser-10.jpg?format=1500w",
